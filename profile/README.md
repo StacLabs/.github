@@ -40,5 +40,5 @@ The following organizations have contributed time and/or funding to support the 
 </p>
 
 <p align="left">
-  <a href="https://www.fao.org/home"><img src="assets/fao-logo-blue-3lines-en.svg" alt="UN FAO" height="85" hspace="15"></a>
+  <a href="https://www.fao.org/home"><img src="https://github.com/stac-utils/stac-fastapi-elasticsearch-opensearch/raw/main/assets/fao-logo-blue-3lines-en.svg" alt="UN FAO" height="85" hspace="15"></a>
 </p>
