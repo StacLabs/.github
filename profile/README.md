@@ -1,6 +1,6 @@
 
 
-![StacLabs Banner](staclabs-orange-banner.png)
+![StacLabs Banner](staclabs-gemini-banner.jpeg)
 
 StacLabs is an open-source incubator and community hub dedicated to advancing the SpatioTemporal Asset Catalog (STAC) ecosystem. We focus on bridging the gap between experimental innovation and production-ready standards, providing a neutral space for the development of tools that simplify how the world’s geospatial data is organized, discovered, and shared.
 
@@ -26,6 +26,12 @@ StacLabs is an open-source incubator and community hub dedicated to advancing th
 | [**gostac-validator**](https://github.com/StacLabs/gostac-validator) | STAC Validator | ![GitHub Release](https://img.shields.io/github/v/release/StacLabs/gostac-validator?style=flat&color=orange&label=) | ![GitHub Repo stars](https://img.shields.io/github/stars/StacLabs/gostac-validator?style=flat&label=) | - | Enterprise-grade, ultra-fast JSON Schema validator for STAC items and collections. Written in Golang. |
 ||||||
 | [**stac-os-rs**](https://github.com/jonhealy1/stac-os-rs) | STAC API | ![GitHub Release](https://img.shields.io/github/v/release/StacLabs/stac-os-rs?style=flat&color=orange&label=) | ![GitHub Repo stars](https://img.shields.io/github/stars/jonhealy1/stac-os-rs?style=flat&label=) | - | STAC OSIRIS: A STAC API Opensearch server built with Rust |
+||||||
+| [**merkle-tree**](https://github.com/stacchain/merkle-tree) | StacChain | ![GitHub Release](https://img.shields.io/github/v/release/stacchain/merkle-tree?style=flat&color=orange&label=) | ![GitHub Repo stars](https://img.shields.io/github/stars/stacchain/merkle-tree?style=flat&label=) | - | STAC extension that enhances metadata integrity by encoding items, collections, and catalogs using Merkle hash trees. |
+| [**stac-api-merkle-verification**](https://github.com/stacchain/stac-api-merkle-verification) | StacChain | ![GitHub Tag](https://img.shields.io/github/v/tag/stacchain/stac-api-merkle-verification?style=flat&color=orange&label=) | ![GitHub Repo stars](https://img.shields.io/github/stars/stacchain/stac-api-merkle-verification?style=flat&label=) | - | STAC API extension defining the standard for advertising Merkle Roots, serving Inclusion Proofs, and performing server-side integrity checks on STAC Items. |
+| [**stac-fastapi-merkle**](https://github.com/stacchain/stac-fastapi-merkle) | StacChain | ![GitHub Tag](https://img.shields.io/github/v/tag/stacchain/stac-fastapi-merkle?style=flat&color=orange&label=) | ![GitHub Repo stars](https://img.shields.io/github/stars/stacchain/stac-fastapi-merkle?style=flat&label=) | - | stac-fastapi extension adding cryptographic data integrity verification — server-side validation of STAC Items via Merkle Roots and Inclusion Proofs. |
+| [**stac-merkle-tree-cli**](https://github.com/stacchain/stac-merkle-tree-cli) | StacChain | ![PyPI version](https://img.shields.io/pypi/v/stac-merkle-tree-cli?style=flat&color=orange&label=) | ![GitHub Repo stars](https://img.shields.io/github/stars/stacchain/stac-merkle-tree-cli?style=flat&label=) | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/stac-merkle-tree-cli?period=total&units=NONE&left_color=GREY&right_color=BLUE&left_text=downloads)](https://pepy.tech/projects/stac-merkle-tree-cli) | CLI tool for hashing datasets, generating inclusion proofs, and populating static STAC catalogs with merkle-tree extension data. |
+| [**stacchain-smart-contracts**](https://github.com/stacchain/stacchain-smart-contracts) | StacChain | ![GitHub Tag](https://img.shields.io/github/v/tag/stacchain/stacchain-smart-contracts?style=flat&color=orange&label=) | ![GitHub Repo stars](https://img.shields.io/github/stars/stacchain/stacchain-smart-contracts?style=flat&label=) | - | Solidity contracts for Registry Anchoring and Tokenized Licenses. |
 ||||||
 
 ### Sponsors & Supporters
